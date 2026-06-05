@@ -1,0 +1,6 @@
+{
+  "name": "Dr. S.K. Jain - Premium Healthcare Platform",
+  "description": "World-class luxury medical branding and diagnostic platform for Dr. S.K. Jain, featuring interactive diagnostic booking, pre-triage AI symptoms assistant, journals, and continuity portals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
